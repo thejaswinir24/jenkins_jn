@@ -4,6 +4,6 @@ public class HelloTest {
     @Test
     public void testMessage(){
         String msg="Hello";
-        assertEquals("Hello",msg);
+        assertEquals("Hi",msg);
     }
 }
